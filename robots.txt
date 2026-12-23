@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://antigrav3026-cyber.github.io/sitemap.xml
+Sitemap: https://antigrav3026-cyber.github.io/clean-text/sitemap.xml
